@@ -1,4 +1,4 @@
-🧑‍💻 Kariuki Cyrus — Personal Portfolio Website
+🧑‍💻  Personal Portfolio Website
 
 Welcome to my personal developer portfolio!  
 This project showcases who I am, what I build, and where I’m heading in my web development journey.
